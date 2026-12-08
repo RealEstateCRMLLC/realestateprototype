@@ -31,3 +31,8 @@ database.sqlite
 client-next/.next/
 client-next/node_modules/
 client-next/out/
+
+# SENSITIVE/GENERATED: raw gzipped session transcripts + distillaries captured leaked
+# API keys (OpenRouter, Jules). Kept on disk only, never committed.
+# Redacted memory committed at .hypercode/agent_memory/memories.json
+.hypercode/imported_sessions/
